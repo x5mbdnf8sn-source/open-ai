@@ -1,0 +1,5 @@
+{
+  "name": "OmniAI Chat",
+  "description": "A unified chat interface for Gemini, ChatGPT, and Claude with instant guest access and Google Authentication.",
+  "requestFramePermissions": []
+}
